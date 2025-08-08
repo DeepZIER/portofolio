@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hari 1 (navbar)</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+    <!-- navbar -->
+    <header>
+        <div class="judul">
+            <img src="media/logo.png" alt="" />
+        </div>
+
+        <nav class="nav">
+            <ul class="ul-nav">
+                <li class="li-nav"><a href="#home">Home</a></li>
+                <li class="li-nav"><a href="#about">About Me</a></li>
+                <li class="li-nav"><a href="#sertifikat">Sertifikat</a></li>
+                <li class="li-nav"><a href="#project">Project</a></li>
+                <li class="li-nav"><a href="#memory">Memory</a></li>
+                <li class="li-nav"><a href="#lainnya">Others</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <box-icon name="menu-alt-right" size="md" color="#fff"></box-icon>
+        </div>
+    </header>
+    <!-- isi -->
+
+    <div class="container">
+        <div class="absolute">
+            <div class="absolute inset-0 justify-center">
+                <div class="bg-shape1 opacity-50 bg-blur"></div>
+                <div class="bg-shape2 opacity-50 bg-blur"></div>
+                <div class="bg-shape3 opacity-50 bg-blur"></div>
+                <div class="bg-shape4 opacity-50 bg-blur"></div>
+                <div class="bg-shape5 opacity-50 bg-blur"></div>
+                <div class="bg-shape6 opacity-50 bg-blur"></div>
+            </div>
+        </div>
+        <div class="none" id="home"></div>
+
+        <div class="wrapper">
+            <section class="section">
+                <div class="home-img">
+                    <img src="media/foto/me(hover).jpg" alt="" data-aos="zoom-in-right" data-aos-duration="1000" />
+                </div>
+                <div class="home-content" data-aos="zoom-in-left" data-aos-duration="1700">
+                    <h3 data-aos="fade-left" data-aos-duration="1100">
+                        Hi, It's <span>Muhazir</span>
+                    </h3>
+                    <h1 data-aos="fade-left" data-aos-duration="1200">
+                        Im a &nbsp;<span id="typewriter"></span><span id="cursor">|</span>
+                    </h1>
+                    <p data-aos="fade-left" data-aos-duration="1300">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea iure distinctio voluptatem dicta. Placeat aut dignissimos suscipit perferendis nulla saepe temporibus fuga exercitationem consequatur ad!
+                    </p>
+                    <div class="social-icon">
+                        <a href="">
+                            <box-icon name="instagram" type="logo" size="md" color="#fff"></box-icon>
+                        </a>
+                        <a href="">
+                            <box-icon type="logo" name="linkedin" size="md" color="#fff"></box-icon>
+                        </a>
+                        <a href="">
+                            <box-icon name="whatsapp" type="logo" size="md" color="#fff"></box-icon>
+                        </a>
+                        <a href="">
+                            <box-icon name="gmail" type="logo" size="md" color="#fff"></box-icon>
+                        </a>
+                    </div>
+
+                    <a href="" class="btn-home">Download CV</a>
+                </div>
+            </section>
+        </div>
+
+        <!-- about me -->
+        <div class="wrapper" id="about">
+            <h1 data-aos="zoom-in-down" data-aos-duration="1000">
+                About &nbsp; <span>Me</span>
+            </h1>
+            <section class="section">
+                <div class="about-content" data-aos="zoom-in-up" data-aos-duration="1000">
+                    <img src="media/logo.png" alt="" />
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum quo vitae optio itaque debitis assumenda molestiae omnis quos, tempore non explicabo unde adipisci totam quasi voluptas, voluptatibus pariatur cum. Commodi quis ducimus fugiat alias expedita
+                        esse voluptatem repellendus beatae laudantium?pariatur cum. Commodi quis ducimus fugiat alias expedita esse voluptatem repellendus beatae laudantium?
+                    </p>
+                </div>
+
+                <div class="skill-wrap">
+                    <div id="softskill" class="skill" data-aos="flip-right" data-aos-duration="1000">
+                        <h2>Softskills</h2>
+                        <ul>
+                            <li>Displin</li>
+                            <li>Bertanggung Jawab</li>
+                            <li>Pantang Menyerah</li>
+                            <li>Mahir dalam Public Speaking</li>
+                            <li>Mampu Bekerja sama dengan baik dalam tim.</li>
+                            <li>Selalu ingin tahu dan selalu Belajar</li>
+                        </ul>
+                    </div>
+                    <div class="garis-vertikal" data-aos="flip-down" data-aos-duration="1300"></div>
+
+                    <div id="hardskill" class="skill" data-aos="flip-left" data-aos-duration="1000">
+                        <h2>Hardskills</h2>
+
+                        <li>
+                            <h3>Web Progamming</h3>
+                            <span class="bar"><span class="web"></span></span>
+                        </li>
+                        <li>
+                            <h3>UI/UX Design</h3>
+                            <span class="bar"><span class="design"></span></span>
+                        </li>
+                        <li>
+                            <h3>Network</h3>
+                            <span class="bar"><span class="network"></span></span>
+                        </li>
+                        <li>
+                            <h3>Data Analyst</h3>
+                            <span class="bar"><span class="data"></span></span>
+                        </li>
+                        <li>
+                            <h3>Microsoft</h3>
+                            <span class="bar"><span class="microsoft"></span></span>
+                        </li>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="wrapper" id="sertifikat">
+            <h1 data-aos="zoom-in-down">Sertifikat</h1>
+            <section class="section">
+                <div class="sertifikat-content" data-aos="flip-down" data-aos-duration="1300">
+                    <!-- list -->
+                    <div class="sertifikat-wrap">
+                        <!-- item -->
+                        <div class="sertifikat-card">
+                            <img src="media/sertifikat/sertif1.jpg" alt="" />
+                        </div>
+                        <div class="sertifikat-card">
+                            <!-- item -->
+                            <img src="media/sertifikat/sertif2.jpg" alt="" />
+                        </div>
+                        <div class="sertifikat-card">
+                            <!-- item -->
+                            <img src="media/sertifikat/sertif3.jpg" alt="" />
+                        </div>
+                        <div class="sertifikat-card">
+                            <!-- item -->
+                            <img src="media/sertifikat/sertif4.jpg" alt="" />
+                        </div>
+                        <div class="sertifikat-card">
+                            <!-- item -->
+                            <img src="media/sertifikat/sertif5.jpg" alt="" />
+                        </div>
+                        <div class="sertifikat-card">
+                            <!-- item -->
+                            <img src="media/sertifikat/sertif6.jpg" alt="" />
+                        </div>
+                    </div>
+                    <!-- tombol -->
+                    <div class="btn-sertif">
+                        <button id="prev"><</button>
+                        <button id="next">></button>
+                    </div>
+
+                    <ul class="dots">
+                        <li class="active"></li>
+                        <li></li>
+                        <li></li>
+                        <li></li>
+                        <li></li>
+                        <li></li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- sertifikat -->
+
+        <!-- projek -->
+        <!-- <div class="penyesuaian"> -->
+        <div class="wrapper" id="project">
+            <h1 data-aos="zoom-in-down" data-aos-duration="1000">Project</h1>
+            <section class="section">
+                <div class="project-content">
+                    <h2>Tunggu yaa... Sedang ku usahakan</h2>
+                </div>
+            </section>
+        </div>
+
+        <!-- memory -->
+        <div class="wrapper" id="memory">
+            <h1 data-aos="zoom-in-down" data-aos-duration="1000">Memory</h1>
+            <section class="section">
+                <div class="memory-content" data-aos="zoom-in-up" data-aos-duration="1500">
+                    <h3 data-aos="zoom-in-up" data-aos-duration="1000">
+                        Highlight momen terbaik yang pernah saya lewati
+                    </h3>
+                    <div class="memory-slider" style="--quantity: 8">
+                        <div class="memory-item" style="--position: 1">
+                            <img src="media/sertifikat/sertif1.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 2">
+                            <img src="media/Gallery/me.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 3">
+                            <img src="media/Gallery/me.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 4">
+                            <img src="media/Gallery/me.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 5">
+                            <img src="media/Gallery/me.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 6">
+                            <img src="media/Gallery/me.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 7">
+                            <img src="media/Gallery/me.jpg" alt="" />
+                        </div>
+                        <div class="memory-item" style="--position: 8">
+                            <img src="media/foto/me2.jpg" alt="" />
+                        </div>
+                    </div>
+                    <button class="btn-memory" data-aos="flip-down" data-aos-duration="500" data-aos-offset="-10">
+              Lihat Semua
+            </button>
+                </div>
+            </section>
+        </div>
+
+        <!-- lainnya -->
+        <div class="wrapper" id="lainnya">
+            <h1 data-aos="zoom-in-down" data-aos-duration="1000">Others</h1>
+
+            <section class="section">
+                <div class="other-content">
+                    <div class="other-slider">
+                        <div class="other-item">
+                            <h2>slide 1</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste quaerat ex ullam eum quo aliquid architecto? Natus, nulla optio. Saepe.
+                            </p>
+                        </div>
+                        <div class="other-item">
+                            <h2>slide 2</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste quaerat ex ullam eum quo aliquid architecto? Natus, nulla optio. Saepe.
+                            </p>
+                        </div>
+                        <div class="other-item">
+                            <h2>slide 3</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste quaerat ex ullam eum quo aliquid architecto? Natus, nulla optio. Saepe.
+                            </p>
+                        </div>
+                        <div class="other-item">
+                            <h2>slide 4</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae molestias facere impedit iste aliquid autem dolorum. Nam non eum laboriosam itaque fugiat, similique, doloremque ex sunt fuga placeat optio aliquid cupiditate aperiam velit maxime inventore
+                                ad officia mollitia commodi quidem.
+                            </p>
+                        </div>
+                        <div class="other-item">
+                            <h2>Slide 5</h2>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi, iusto quidem ipsam perspiciatis veritatis velit asperiores magnam similique, voluptas aliquid, nostrum ipsa est rerum alias temporibus minima sunt quas mollitia enim cumque voluptatibus
+                                aliquam? Aut molestias sunt voluptas aliquam possimus.
+                            </p>
+                        </div>
+                        <div class="other-item">
+                            <h2>Slide 6</h2>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi, iusto quidem ipsam perspiciatis veritatis velit asperiores magnam similique, voluptas aliquid, nostrum ipsa est rerum alias temporibus minima sunt quas mollitia enim cumque voluptatibus
+                                aliquam? Aut molestias sunt voluptas aliquam possimus.
+                            </p>
+                        </div>
+                        <div class="other-item">
+                            <h2>Slide 7</h2>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi, iusto quidem ipsam perspiciatis veritatis velit asperiores magnam similique, voluptas aliquid, nostrum ipsa est rerum alias temporibus minima sunt quas mollitia enim cumque voluptatibus
+                                aliquam? Aut molestias sunt voluptas aliquam possimus.
+                            </p>
+                        </div>
+
+                        <div id="other-prev">
+                            <</div>
+                                <div id="other-next">></div>
+                        </div>
+                        <div class="makna-puisi">
+                            <div class="other-item-exp" id="exp-1">
+                                <h1>Slide 1</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error?
+                                    Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                            <div class="other-item-exp" id="exp-2">
+                                <h1>Slide 2</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error?
+                                    Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                            <div class="other-item-exp" id="exp-3">
+                                <h1>Slide 3</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error?
+                                    Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                            <div class="other-item-exp" id="exp-4">
+                                <h1>Slide 4</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error?
+                                    Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                            <div class="other-item-exp" id="exp-5">
+                                <h1>Slide 5</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error?
+                                    Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                            <div class="other-item-exp" id="exp-6">
+                                <h1>Slide 6</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error?
+                                    Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                            <div class="other-item-exp" id="exp-7">
+                                <h1>Slide 7</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo,
+                                    molestiae quis id culpa sed voluptate voluptates error? Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliqua. Aliquam adipisci ad nostrum deleniti obcaecati quasi natus, accusantium
+                                    assumenda, cupiditate delectus beatae, at libero non sit nisi! Illo, molestiae quis id culpa sed voluptate voluptates error? Ut alias reprehenderit natus maiores, reiciendis cupiditate, illum, magni in error aliquam
+                                    quibusdam illo minima unde eum odit. Perspiciatis, dignissimos necessitatibus corporis vitae eum cumque.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+            </div>
+
+            <!-- </div> -->
+            <footer>
+                <p>&copy; 2025 Ahmad Muhazir|Aji|Hazir</p>
+            </footer>
+        </div>
+        <script src="src/script.js"></script>
+        <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+        <script>
+            AOS.init();
+        </script>
+</body>
+
+</html>
